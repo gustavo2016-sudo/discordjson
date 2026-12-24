@@ -1,9 +1,9 @@
 {
-  "version": "2026.12.24.3",
-  "notes": "Equicord 1.15.23.0 with custom plugins, theme and fixes preserved. Signed compiled updates apply on your next full restart.",
+  "version": "2026.12.24.4",
+  "notes": "Updates now has its own Equicord settings tab, with automatic updates, manual checks, restart and previous-build recovery.",
   "installer": {
-    "size": 85005750,
-    "sha256": "9d930efd055c203a2bb5a0e2119d936dc21cc8186a56f874c7d5f8b2453e1a9e",
+    "size": 85006262,
+    "sha256": "7b2a6a4d51d2b5dfa69495ba654fdd9b66a07130e2461191cd9e447c7c76bd87",
     "parts": [
       {
         "name": "setup-000.part",
@@ -23,192 +23,192 @@
       {
         "name": "setup-003.part",
         "size": 2097152,
-        "sha256": "021fa74410e78929f3c105c6c686d9be8ee1d5b102a02e979cf6c5e049d1d12f"
+        "sha256": "6c48147836fca05a3efc894565653b6d1f3e47780de2690042c4927a4c64b030"
       },
       {
         "name": "setup-004.part",
         "size": 2097152,
-        "sha256": "4263ab104411cc26bdee170cdb2927527572d94cc75aa34ad1b2da6c2ec94313"
+        "sha256": "aaa954fd83c8f1ef881609e72c85151edad3679ba97faa2b5504cc7154b88ed1"
       },
       {
         "name": "setup-005.part",
         "size": 2097152,
-        "sha256": "3b491ca6dd364e3bb466e06a678ef94defb0bf052634aadbc0745ded21154522"
+        "sha256": "9328d2526e7172d99dddee76ee3d2839d75b6a15e16c454c9d60a13c34766d67"
       },
       {
         "name": "setup-006.part",
         "size": 2097152,
-        "sha256": "c7dacad23990ab5df97f81ddeeb7c5c7c13f630d1164de1494cc9b7ea121935e"
+        "sha256": "be69c9002b3363c8d2e494301ace0473a7a838c3f5ae8ebdd54367a0b31000a5"
       },
       {
         "name": "setup-007.part",
         "size": 2097152,
-        "sha256": "855e3321fa76ee0a68bb9c97f218575a875e3321408fca642e4f1aeacde66d36"
+        "sha256": "6278259f5f921fbee0701c6ff4afa5d7fd6323b98b780c39059bee04c4cf8a40"
       },
       {
         "name": "setup-008.part",
         "size": 2097152,
-        "sha256": "41aa71dbddda757d943e69b607e77c0e83a2821321c622f918cd833137fb8650"
+        "sha256": "9e04bce1d3a424250df5953ff6fd4b9fac1cf896556a88eae788ab307a5f92b6"
       },
       {
         "name": "setup-009.part",
         "size": 2097152,
-        "sha256": "7fcdd9126368510cab1a927c80ff903c1b1c956c756ab57afae85a9ce547372f"
+        "sha256": "e974b7052fc52fae8db2130edf2b30b1593a9c8ad0f0ae5557898b46667e94c8"
       },
       {
         "name": "setup-010.part",
         "size": 2097152,
-        "sha256": "be75f3e3b71133c497c6893960235594a39cbcc143edd4284301ec15ce815a31"
+        "sha256": "c0b86957f8db1bf9f5af2f6bea54292287fc38f5600a1cdc1af47a820b496420"
       },
       {
         "name": "setup-011.part",
         "size": 2097152,
-        "sha256": "d2d27f7076e2c191a6edbde54600d2d45f3f6d362dd24985a810944a09b375c1"
+        "sha256": "ac52e36d2860fdce933062f0b34a57a50fd4f9d141099b974946d76f08b85a67"
       },
       {
         "name": "setup-012.part",
         "size": 2097152,
-        "sha256": "1210c8b352a5ba34aaafd3ee0f6b5d0659ecd9587b626b931d34fd4c7ca7ed50"
+        "sha256": "b0e03313a9abda722b4e58d61a7907297986f5766af9cbc3aaa6325a4a56365c"
       },
       {
         "name": "setup-013.part",
         "size": 2097152,
-        "sha256": "a7d60bf5ec45a88069d09f0cda44f3c9dd0ad924c00227e1478bbfebc2f95185"
+        "sha256": "9536311b9b16fd8d3a25529208d24d5614585c96a4b4071b60211e5270ca4910"
       },
       {
         "name": "setup-014.part",
         "size": 2097152,
-        "sha256": "17bbd9188defccddfc1ec5a3601389e1bda4c48ecea845dc0cb020b58b716603"
+        "sha256": "6a5bcdc39051a8eb4a877ae75fda5685134f51bbfb735ddce68ce66f17ae74b5"
       },
       {
         "name": "setup-015.part",
         "size": 2097152,
-        "sha256": "c883b2c76e83fb82bfe9bfff95fc542a48fd146e7341d32076cd448fb42f8682"
+        "sha256": "4c18821a008a9bde12f52c66e56b1657c1250be1dad184d0f2139c6703d8ffc7"
       },
       {
         "name": "setup-016.part",
         "size": 2097152,
-        "sha256": "a05df0ee3f7dee1e13359b49eb4b4d838c9312c8c188cb6d0e0b8a3778c7444c"
+        "sha256": "0a0b0f959208be60961c0eba797b381b940dd5dd08788488d956896b33df3944"
       },
       {
         "name": "setup-017.part",
         "size": 2097152,
-        "sha256": "b52c095cee07a998a8277d9b97f4644f0965e16c2e70da58a4f3ea0406c11d59"
+        "sha256": "c9177343481a61a5b6551dff1f944a019aaf3aaba908235b3f36637632ebe012"
       },
       {
         "name": "setup-018.part",
         "size": 2097152,
-        "sha256": "2e0a17f67866fac4214e1627a854537546bbfbef8bf977ddeeabe1cca08deb06"
+        "sha256": "dbe4c7a561bf5eb5c49d7e058573b52ec1946927a61b5cecafa24cfd79f7a776"
       },
       {
         "name": "setup-019.part",
         "size": 2097152,
-        "sha256": "b9788df6b1726495da693c9adc69f4d8342570e34a6237bfc4da60ae1b321daa"
+        "sha256": "1a3e43c9e5b76f75d58293220ec353f2d76d098ef586a06defbd412c3eb25837"
       },
       {
         "name": "setup-020.part",
         "size": 2097152,
-        "sha256": "c4c9b233e605c86e3a22beb07bb3739e0492ae9879e1065962124508f8ffc027"
+        "sha256": "3f7011c0522785ae6f9da4acce294de5c0f2690f2cf87ad9eac7ea432160285c"
       },
       {
         "name": "setup-021.part",
         "size": 2097152,
-        "sha256": "132ac1421b4b61eda77ee98f8067e18ec285f78368bdad2578d09bbd7d2810fd"
+        "sha256": "e88845e5a13165e3057f4a6e5da1d2d8e7f9085dbc73f05aef55e818123f313b"
       },
       {
         "name": "setup-022.part",
         "size": 2097152,
-        "sha256": "bc113df5d535ab46e83d693ad8f913e440da0d94588e14011a78dc635b802fe8"
+        "sha256": "41dcaa3e315ebb4913270c99ab55cc5964595b9d72de368d1ce06d678fc87f59"
       },
       {
         "name": "setup-023.part",
         "size": 2097152,
-        "sha256": "163d42c4f207eccc0d062988d8136423992115974d9e3bef03fd1076935377a7"
+        "sha256": "40a4fd8519c4d8244abe44a1df64097380ccdd22984d773169a29366a0c41c53"
       },
       {
         "name": "setup-024.part",
         "size": 2097152,
-        "sha256": "f479ec885f5ef621fff4469c90771a9a38db2d311f1d0275c1054f8b4bcf26f0"
+        "sha256": "fd2f7e8530c6a15142aa54c3a7099ec426b09010bf704c2691aa936f4841863d"
       },
       {
         "name": "setup-025.part",
         "size": 2097152,
-        "sha256": "2b609d7aca5e7a534e48de4c9f2a3edda740eda0f01e1644f141ab76b23e8fa0"
+        "sha256": "c350d9773bbfb9e2b99f376d2bfdfa48bd34ed153112b4fee52ad79c90b26be8"
       },
       {
         "name": "setup-026.part",
         "size": 2097152,
-        "sha256": "9b17fe322828218b71de1016a5732c025092dab35aed1ee18e44cb5faf8e055c"
+        "sha256": "4a8a0a20129079e5af42cb368d3d3cd5964d49aa3ee46a886a4823192d6290f4"
       },
       {
         "name": "setup-027.part",
         "size": 2097152,
-        "sha256": "1f15270fba1d8477feb25a138723ea85837e103fb95ff749f84d5d6020a5c836"
+        "sha256": "8e5a389ca445772016beab5ffab477155d0d12f4610fa274a0e72a9db2b6e5a5"
       },
       {
         "name": "setup-028.part",
         "size": 2097152,
-        "sha256": "2192f7eddde2c39bd496c8af19e5ab1f5f5a5d4428da044f6991603f833ccdbc"
+        "sha256": "77a0782553193f2ccb760d30c6b3f41bc2ee0041157b862d7158395835577362"
       },
       {
         "name": "setup-029.part",
         "size": 2097152,
-        "sha256": "a7d05770db435a9752c3ebfbee0c2ba0ca905a99743dd0307fa726189c10ea95"
+        "sha256": "4b0f08fbf8dbf935bc6e24b9222c729fe0a57483d53a9b230f3f9b3c5d0c6fb0"
       },
       {
         "name": "setup-030.part",
         "size": 2097152,
-        "sha256": "dc7d3d0496b21533ddbfdcf6f710ae66a8e7e786b9fe546f28c269a3d8e48530"
+        "sha256": "7c95098636f71c1e4f5eb092eecb647b3f92e92f34e6d5ee8a2deb87c00cfa13"
       },
       {
         "name": "setup-031.part",
         "size": 2097152,
-        "sha256": "7d67d91c6a57754b219ed869617adb50de85a407d16c0fe47457f1007a27a7e3"
+        "sha256": "18d26b05c7b780bca83ac9f5f628e5c336691c61a69f23065fbe48158afb9760"
       },
       {
         "name": "setup-032.part",
         "size": 2097152,
-        "sha256": "87e2cb4181e595d333bb4b13560c990800d94895b105b9bb6cea1f9bcc36e68b"
+        "sha256": "a01c0b2ef5c91bd6fe3a6a34f2c40e5e31c7ae4527512e11eb7678b1b87ed757"
       },
       {
         "name": "setup-033.part",
         "size": 2097152,
-        "sha256": "3b3a9b2ed8fa6e54a7ff8e231677f11f35b7b4dbfee2112b474f9ff01fe22dbe"
+        "sha256": "9842a91652fe540e31d45b7df50096d160f7292f1936e5f848ecc1c789e1e265"
       },
       {
         "name": "setup-034.part",
         "size": 2097152,
-        "sha256": "7002ed6b745e71c332f173e41161af22242c86d49ae8676c570df615ec43d957"
+        "sha256": "f077ef155fa43990d131b68eb07b61b46c25a02a0875464f96422b00ec150713"
       },
       {
         "name": "setup-035.part",
         "size": 2097152,
-        "sha256": "41a45ee4ec89f3ad48ec93ad2531a05b74750410c35a4cb47319efdd238e885a"
+        "sha256": "f2bb4b494906f4aa65257f17e23e9300779c089b6f2d64ae94cb6cb26a72b9f9"
       },
       {
         "name": "setup-036.part",
         "size": 2097152,
-        "sha256": "ad936a422e61ebe45f172c54115e10944590e77ebfc1b9553a8ff7df06d67cbc"
+        "sha256": "9d5dd9161ce5889540251f07f8d4f5613c270556eaa4313a4758fc7ee3e9ec99"
       },
       {
         "name": "setup-037.part",
         "size": 2097152,
-        "sha256": "cc248a0c96870816d695b7f816314ae4060e0d71196e6036497ccc77474c5af0"
+        "sha256": "41e88cc7d161aba67bc3a4fda3df5449d1786bc8354c98d034009a0b24ee65a4"
       },
       {
         "name": "setup-038.part",
         "size": 2097152,
-        "sha256": "056822319b28751e1052e4f9a4cbc5c972bb52147e1a90f674a69dd81ccdf082"
+        "sha256": "3892f8ad1356cb6b0059473b623e8ef07237d7c26726da83d4ba50fbdda5ea8e"
       },
       {
         "name": "setup-039.part",
         "size": 2097152,
-        "sha256": "e6ddfaf82871352ab5e31dc72ff79b5a6dd071b646b6f4b340cbcdf5b0e7ea32"
+        "sha256": "747f434b89bbe70f34f355bd4c78a65c14949a06a246475c8e81919388eb750d"
       },
       {
         "name": "setup-040.part",
-        "size": 1119670,
-        "sha256": "83dd8ea081d62e233fb5090ab3a3d7411098537c01b14ca23f3ab2fb318dc076"
+        "size": 1120182,
+        "sha256": "5546046990635fb1fdc2b22802107c3cb752a36e6b7f27c3aabbcc3728525f74"
       }
     ]
   }
