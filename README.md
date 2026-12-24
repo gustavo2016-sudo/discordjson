@@ -1,3 +1,3 @@
-# Equicord Custom updates
+# Discord custom updates
 
-Distribution repository for signed custom Equicord builds. The initial release is being validated.
+Publication is paused. No source distribution has been approved.
