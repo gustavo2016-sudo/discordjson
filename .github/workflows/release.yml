@@ -1,0 +1,91 @@
+name: Publish compiled custom build
+on:
+  push:
+    branches: [main]
+    paths: [release.json]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: publish-custom-build
+  cancel-in-progress: false
+jobs:
+  release:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+      - name: Verify and assemble compiled assets
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $release = Get-Content release.json -Raw | ConvertFrom-Json
+          if ($release.version -notmatch '^\d+\.\d+\.\d+\.\d+$') { throw 'Invalid release version' }
+          $publicKey = @'
+          -----BEGIN PUBLIC KEY-----
+          MIIBojANBgkqhkiG9w0BAQEFAAOCAY8AMIIBigKCAYEAy3Yqtx2Dt7BThfX+dVoR
+          TY08ytcZfu6Hu//uuV8aVyI5eSXbaajS7gn9twz9CfZfAu8BJjU1vwaLNuuCwGSJ
+          XajxRWLWEViba72Z9xoTheBHqSMWhrI4KITcYohIx3XxO6H4CbQrAwS4XzNi0UdJ
+          wgWGHkQao+Bve3OIKFDubII1xU9wEVgHKPrHuBfprng4viIpuCHhGbfwVWCZTDc3
+          EubfmOI30YPE70NMkEVqNMCMx5dx/YQDfs2ULn7Thy0T4pffCiZeJ+NByxBwmHYM
+          ZRQiqr0IOGvOAqItDJS1NZpSNaNnSvPjzcDHaCTTQO2PqLMV5aOL9Kn3zbmBCO7Y
+          HhJr/ryQ4f09HesXNYGwR6rlurn3rsuerNv4Z8VaoIbLv0yOjMkpC2/C/+EKdnsj
+          IYbYO2XgCDUwWFSMPtuIFrEHR1LcrDD914LrKw8HyjzdrHKrzYXmZSCO4gKE+cua
+          VBJrdwNoCySgqxDZtDvhpCnrMCdzJXI0VLxXyyFpqfyJAgMBAAE=
+          -----END PUBLIC KEY-----
+          '@
+          $envelope = Get-Content updates/latest.json -Raw | ConvertFrom-Json
+          $data = [Convert]::FromBase64String($envelope.payload)
+          $rsa = [Security.Cryptography.RSA]::Create()
+          $rsa.ImportFromPem($publicKey)
+          if (-not $rsa.VerifyData($data, [Convert]::FromBase64String($envelope.signature), [Security.Cryptography.HashAlgorithmName]::SHA256, [Security.Cryptography.RSASignaturePadding]::Pkcs1)) { throw 'Invalid manifest signature' }
+          $manifest = [Text.Encoding]::UTF8.GetString($data) | ConvertFrom-Json
+          if ($manifest.version -ne $release.version -or $manifest.PSObject.Properties.Name -contains 'source') { throw 'Invalid distribution metadata' }
+          $variants = @('plain','blur','theme-plain','theme-plain-native-font','theme-blur','theme-blur-native-font')
+          if (@($manifest.packages.PSObject.Properties).Count -ne 6) { throw 'Invalid package count' }
+          $allowed = @('package.json','patcher.js','patcher.js.LEGAL.txt','preload.js','renderer.css','renderer.js','renderer.js.LEGAL.txt','LICENSE.txt','SOURCE.txt','custom-update.json')
+          foreach ($variant in $variants) {
+            $asset = $manifest.packages.$variant
+            $name = "desktop-$variant.zip"
+            $file = Join-Path updates $name
+            if ($asset.url -cne "https://github.com/gustavo2016-sudo/discordjson/releases/download/$($release.version)/$name" -or (Get-Item $file).Length -ne $asset.size -or (Get-FileHash $file).Hash -ine $asset.sha256) { throw "Invalid package: $name" }
+            $zip = [IO.Compression.ZipFile]::OpenRead((Join-Path $PWD $file))
+            try { if ($zip.Entries.Count -ne $allowed.Count -or @($zip.Entries.FullName | Select-Object -Unique).Count -ne $allowed.Count -or @($zip.Entries | Where-Object { $allowed -cnotcontains $_.FullName }).Count -ne 0) { throw "Unapproved package contents: $name" } }
+            finally { $zip.Dispose() }
+          }
+          New-Item -ItemType Directory publish | Out-Null
+          $output = [IO.File]::Create((Join-Path $PWD 'publish/Equicord-Setup.exe'))
+          try {
+            $index = 0
+            foreach ($part in $release.installer.parts) {
+              if ($part.name -cne ('setup-{0:D3}.part' -f $index)) { throw 'Invalid installer part order' }
+              $file = Join-Path installer-parts $part.name
+              if ((Get-Item $file).Length -ne $part.size -or (Get-FileHash $file).Hash -ine $part.sha256) { throw 'Invalid installer part' }
+              $inputFile = [IO.File]::OpenRead((Join-Path $PWD $file))
+              try { $inputFile.CopyTo($output) } finally { $inputFile.Dispose() }
+              $index++
+            }
+          } finally { $output.Dispose() }
+          if ((Get-Item publish/Equicord-Setup.exe).Length -ne $release.installer.size -or (Get-FileHash publish/Equicord-Setup.exe).Hash -ine $release.installer.sha256) { throw 'Installer hash mismatch' }
+          $report = Join-Path $PWD 'self-test.json'
+          $p = Start-Process publish/Equicord-Setup.exe -ArgumentList @('--self-test', ('"' + $report + '"')) -WindowStyle Hidden -Wait -PassThru
+          $test = Get-Content $report -Raw | ConvertFrom-Json
+          if ($p.ExitCode -ne 0 -or -not $test.success -or -not $test.checks.compiled_payload_has_no_source_archives -or $test.buildId -cne $manifest.packages.blur.sha256.Substring(0,16)) { throw 'Installer self-test failed' }
+          $release.notes | Set-Content release-notes.txt -Encoding utf8
+      - name: Publish verified compiled files
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $version = (Get-Content release.json -Raw | ConvertFrom-Json).version
+          if ($version -notmatch '^\d+\.\d+\.\d+\.\d+$') { throw 'Invalid release version' }
+          gh release create $version --repo $env:GITHUB_REPOSITORY --target $env:GITHUB_SHA --draft --title "Custom build $version" --notes-file release-notes.txt
+          if ($LASTEXITCODE -ne 0) { throw 'Could not create release draft' }
+          $files = @((Resolve-Path publish/Equicord-Setup.exe).Path, (Resolve-Path updates/latest.json).Path) + @((Get-ChildItem updates/desktop-*.zip -File).FullName)
+          if ($files.Count -ne 8) { throw 'Unapproved release asset count' }
+          gh release upload $version @files --repo $env:GITHUB_REPOSITORY
+          if ($LASTEXITCODE -ne 0) { throw 'Asset upload failed; release remains a draft' }
+          gh release edit $version --repo $env:GITHUB_REPOSITORY --draft=false --latest
+          if ($LASTEXITCODE -ne 0) { throw 'Could not publish release' }
