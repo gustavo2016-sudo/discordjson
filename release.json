@@ -1,9 +1,9 @@
 {
-  "version": "2026.12.28.1",
-  "notes": "Linear desktop volume boosts above 200%, preserved local boosts, fixed user menus in WhosWatching and VoiceChannelLog, and unified custom plugin credits.",
+  "version": "2026.12.31.1",
+  "notes": "Automatic updates now check GitHub every 30 minutes while Discord is open. An in-app notification opens Updates when a signed build is ready. Restart when convenient.",
   "installer": {
-    "size": 85007798,
-    "sha256": "6c0fabde7c61c406b5e89f8062d5e45a11084c3428e4e5324e5d1c5978e2758a",
+    "size": 85009846,
+    "sha256": "30acb86656c6cf5d4a34a65cc90df7860d999a7b6c9f06c70db9c1ebfeb9ab49",
     "parts": [
       {
         "name": "setup-000.part",
@@ -23,192 +23,192 @@
       {
         "name": "setup-003.part",
         "size": 2097152,
-        "sha256": "aa04ca20a7c3dc705ccb208e2c73c5a065c960370481d2fb754c524dd5d58664"
+        "sha256": "6e688ef22403e61b67229eb41b84e584ce30d295cf63593407f05c82a94194d3"
       },
       {
         "name": "setup-004.part",
         "size": 2097152,
-        "sha256": "6d3aa19666b844d292177edcbb5b859e2927ddb95205e4802dc6414c6c6bf87d"
+        "sha256": "c505f9b8869c88b792fd71e3b2e24adf8aa3f6461b68bd4faf562dea0203176c"
       },
       {
         "name": "setup-005.part",
         "size": 2097152,
-        "sha256": "328ea8b02cf5b6bd40b12f0cdcf6b76def1b4b49fa21e093975cbf8ea31e8d0a"
+        "sha256": "f3df90844c95c13e68f730eb51b0d67b418d3a636c1aba209318cc72198fc607"
       },
       {
         "name": "setup-006.part",
         "size": 2097152,
-        "sha256": "bb862bb648cc6f5110ca21bc911789a111f0f338f31d6ed2f5259b6cfffee06e"
+        "sha256": "a2245438fcfd8f4b880ecf3c49d6973abd07bad505663517c1d451b7f41bb12d"
       },
       {
         "name": "setup-007.part",
         "size": 2097152,
-        "sha256": "ae0e0e41c55a701222fa80b3aa6d121b44488d3ae20b329445fd703481d90cfa"
+        "sha256": "934be3618ded1e08f92a384f87f8ea42d751575de4d8f52a2542dd1a5a874c87"
       },
       {
         "name": "setup-008.part",
         "size": 2097152,
-        "sha256": "80e65a82e8c82887407ea8ef27ec51efd3e213ad93c6e6a02d81d7c2a0d6eca6"
+        "sha256": "ee86f46e375f98bc72a7200d63124f1c73668a3123c078b77366d3db1a4dc727"
       },
       {
         "name": "setup-009.part",
         "size": 2097152,
-        "sha256": "0e67796c3787504fb1de55dd2cd300d453a6bef5fc5957e6c47a6e64a0ebc4bd"
+        "sha256": "b73d3ee17d988da24c27161c568f822e26c54baffda6d1a4485f9982b1c5df4c"
       },
       {
         "name": "setup-010.part",
         "size": 2097152,
-        "sha256": "aa1efbd9126a2a025823541bbb59477decc0b4c3cb330730a18f8fd5f178a371"
+        "sha256": "8bc988358456249051cedfa1b1c244673afce05ce2d86642012bf26539833fae"
       },
       {
         "name": "setup-011.part",
         "size": 2097152,
-        "sha256": "cb7244d02c60e64ac03761721af990f70db6a31a420fc595be6b22e2fb1cc657"
+        "sha256": "ce1720b2b5ae4e329ac9fa099e9a08663589e268614add6a81ce4e3b4bd1bdef"
       },
       {
         "name": "setup-012.part",
         "size": 2097152,
-        "sha256": "175d66dd92d4ecb0835aac35d2fbfb51d0b0a69aad34a5646d1dd3134e9548be"
+        "sha256": "bd3c84e50bdf05558835f8e5d87b7f7ccd8709f0fda7125dc0949a82da45e684"
       },
       {
         "name": "setup-013.part",
         "size": 2097152,
-        "sha256": "7f8f8d62d7966e64441f9c586d6ebb7dff47ecba0d0a621ac6dd336537c377f4"
+        "sha256": "43cc35d55c40827ae64c9427dd29b8f8170f4dbd0d2e46519d0e8ef6fd465263"
       },
       {
         "name": "setup-014.part",
         "size": 2097152,
-        "sha256": "34fe0f9ebfa471b0aa0221deba9ad4a2f233a4da1f155b37bc3b11b8721c0c7d"
+        "sha256": "ec2bf9c31df96f1d709bae6f8ddfd42946ba740eeb336e4e9c61f7b8f98c7d78"
       },
       {
         "name": "setup-015.part",
         "size": 2097152,
-        "sha256": "c2ede7062c264e7c4e74862ceea06c3730162cd63851bb272523c80b4e662ee2"
+        "sha256": "e2499f0ebc906b670d9affb633b563331c0d8abb087e3c22af46a806a9f34e71"
       },
       {
         "name": "setup-016.part",
         "size": 2097152,
-        "sha256": "399eeca098f2dec60a93690f812b9d327fafba64a561a95e7df49163fbd7be63"
+        "sha256": "a2f849779951b637320e9c455e7e90f65ea146ad1f8e0444d06051082a931903"
       },
       {
         "name": "setup-017.part",
         "size": 2097152,
-        "sha256": "e50321937928470837a20b923daf0bbea55c76d7b8a6883a69cddac548793b17"
+        "sha256": "2f52f98bff0e7286df64108ef127188c8bda094c65ca99133d2a09951baf9b1b"
       },
       {
         "name": "setup-018.part",
         "size": 2097152,
-        "sha256": "f03133767a3e75770ec8916a6d2840533a7d71f6110ee17cebb030bb9e145dc8"
+        "sha256": "542a8533dcc6e86add8541d952ebdbd0b149cdcfb7a73dba5195dacb313da6b3"
       },
       {
         "name": "setup-019.part",
         "size": 2097152,
-        "sha256": "983861af3529b65c027001d232a6693c649a7eaf6db6cc9cac5a5e49929cb16c"
+        "sha256": "7a33d28271dfc30070a637e453d95ceb691234da3b296bf7976da22533aafc62"
       },
       {
         "name": "setup-020.part",
         "size": 2097152,
-        "sha256": "699df27cb2042ed4cdff1d199a97636fcaf4653b4b4041c2d5099afbd0a8a1d7"
+        "sha256": "af20d4548cad7848fadf79e06ff712043572aa0c9eaed16bade19df3d17ab2db"
       },
       {
         "name": "setup-021.part",
         "size": 2097152,
-        "sha256": "0be203ad8faa3e49b745950c909db449f8667bea7162356b9d1482e9d4ccf121"
+        "sha256": "21239c7e6f3beb4ef0a17fae7da0b092d8c8d5113a97052c346cff08250a5ff4"
       },
       {
         "name": "setup-022.part",
         "size": 2097152,
-        "sha256": "57d8e979d75b5c618ba3d48b85be2b5927f6a3e5951b536d6153cd2ed5c6a225"
+        "sha256": "78d021e5994f92266c5576a7b80f078ff3c8254ff6c78136bb9f680f565a5afe"
       },
       {
         "name": "setup-023.part",
         "size": 2097152,
-        "sha256": "ffa5260d9a77c92f9590a498d9de340b82bc86a2146952b51197db5306af2d4a"
+        "sha256": "0158507b54ebf07fecd94fedf64231f6df0f46d08d4f2e6f71a04d6009bfb2bb"
       },
       {
         "name": "setup-024.part",
         "size": 2097152,
-        "sha256": "a4e5920f4a0d39dd27f0cf04d7faac03319378220d01ff20a089e1353ea63b29"
+        "sha256": "3ee56e07cdfe9e9088223ca5d45226404f96a5d26dda2fc6ee94925f365dd69a"
       },
       {
         "name": "setup-025.part",
         "size": 2097152,
-        "sha256": "a563ea3f4e8c906f7e4549daeb0d3d268f21f958ee854bf9b06bd194085bea60"
+        "sha256": "5ea8dd8b1378b079d078ec0eba699ef658b856360c8685bdfc6d2cb7ae258b92"
       },
       {
         "name": "setup-026.part",
         "size": 2097152,
-        "sha256": "ae169f75ad8994fe0b3d28488e8dcb351d3882df1445b62572bc1c1988359ac6"
+        "sha256": "5314e856ac4ecf96310815a8e5b0dce9edbdab7bfc02f69249ce878b48727182"
       },
       {
         "name": "setup-027.part",
         "size": 2097152,
-        "sha256": "dae6bde7e65b83541112a7301e2f48db181bb8167112eb765b12b9ef01d92b39"
+        "sha256": "7af71322db7b5038d7d92f61d7f775d723acb75a3fc416035e8f542855fca362"
       },
       {
         "name": "setup-028.part",
         "size": 2097152,
-        "sha256": "da775d8e23dfdcf01d4e4956fad47597e51feef7373a57de63609532157f69b9"
+        "sha256": "dab030987ad6a21cc4a0c476ee7cd658b0e222909fc61cb7204fd7d00de46ee1"
       },
       {
         "name": "setup-029.part",
         "size": 2097152,
-        "sha256": "bca5305821281ca18c76283e5fe0543c0a0114f0736a72605b272df4a95d350e"
+        "sha256": "698ef74ccf47f7cd0bd148dee401e1f99cc8375b12fbf93137572ea656fa4471"
       },
       {
         "name": "setup-030.part",
         "size": 2097152,
-        "sha256": "116b794ff4efbad5ad79e47947c4af52a26a0f219753ee92f5887861d66a9639"
+        "sha256": "d21b9f68df1b61f79ee2c09efc3a131a0689f54817ed95d637d0995f78275ae9"
       },
       {
         "name": "setup-031.part",
         "size": 2097152,
-        "sha256": "59b1ebe51ab6400be760bc1166b4db3be4640fc72813e4b08ce9b8693d16b451"
+        "sha256": "5aa5ef5dbd695994c2adbb3b2326827d9346b1073ce0e452b328baad887f69ca"
       },
       {
         "name": "setup-032.part",
         "size": 2097152,
-        "sha256": "7eb7336aa64d3357eb5e64a93f15e96645cf9555aa69c42a61ba44283b468259"
+        "sha256": "b0d82c17a8e91c8a37d36ae905b82aacab071f82bdf6b5ca8aa511502dbb369d"
       },
       {
         "name": "setup-033.part",
         "size": 2097152,
-        "sha256": "2eccd006bb52b2833100d1298c623357de014fea2327b4e1f2b57b3c93d439d3"
+        "sha256": "36c3cc297ad19910b96ce9e1240171b0646f89475ae07193817c70823789371f"
       },
       {
         "name": "setup-034.part",
         "size": 2097152,
-        "sha256": "f2cc5e49e243966a950436eb31f41d88fed684a30b28fc5707dd6269d525853e"
+        "sha256": "25ceb8a14d726e6680c00de0aa83b370e0a71af03dc978aa0d4f1052975b620a"
       },
       {
         "name": "setup-035.part",
         "size": 2097152,
-        "sha256": "e4eb113f6cb5f425501016ed45f084c5a9e22779f628bc8bc8c616d2bc7894ef"
+        "sha256": "0a979d87aa435e19160f4ea2f0239182f45a75b901cd89cb75428dd5d28a5c3f"
       },
       {
         "name": "setup-036.part",
         "size": 2097152,
-        "sha256": "b0f17bc8b93324a60960398e1e5b79b156f30afa2eb14acbaef45029a7d878f1"
+        "sha256": "f9d513b526f21363f8c9d2d5b0e7b9f9488863db2d4a0fee2a434e82fa4fb11c"
       },
       {
         "name": "setup-037.part",
         "size": 2097152,
-        "sha256": "742515caaf6241f240b280f745b0464e2e09db4be672fb3e3dd32ecb3977c48d"
+        "sha256": "e51b24b13259e083123d2cd573250e45415395962bd5cab400eab0212445e6c2"
       },
       {
         "name": "setup-038.part",
         "size": 2097152,
-        "sha256": "108c068bd696c168d3c1b6580d9664fcf30969c1e3f34d36849e45a08343644d"
+        "sha256": "fd9db9024dc80698d13c4e68e70d97bdf227c814d7f2d7035ef2702c55985656"
       },
       {
         "name": "setup-039.part",
         "size": 2097152,
-        "sha256": "a8f8258f25c1dfc4dd9e6151f0ab9506a45ebd720d3558f59e80c1f913eb0281"
+        "sha256": "da0bc5539c2c7f9188e44e3d8f1de013c2ca8a63d1c2766c74fe51799b81dd1e"
       },
       {
         "name": "setup-040.part",
-        "size": 1121718,
-        "sha256": "c6173ca31c0e658e3d53c183fe8c1b21446568e07bc0cd071cdcbd54d40f2c4e"
+        "size": 1123766,
+        "sha256": "bbf36c5b2ac7f58314b118ebf81b0699159e3a66b1f98236e6dcd0b2d1ee93df"
       }
     ]
   }
